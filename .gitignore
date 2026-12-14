@@ -1,0 +1,22 @@
+# Python
+*.pyc
+*.pyo
+__pycache__/
+*.pyd
+
+
+# Virtual environment
+.venv/
+
+# VS Code
+.vscode/
+
+
+# Environment variables
+.env
+
+# Misc
+*.bak
+*.dir
+*.datdocs/
+notes.txt
