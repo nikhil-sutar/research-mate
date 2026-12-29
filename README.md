@@ -100,7 +100,7 @@ Error body: `{"status": "error", "message": "..."}`
 
 ## Manual loop vs LangGraph
 
-I first built this with a hand-written agent loop and my own store for pending approvals. In the LangGraph version, the framework handles the loop, tool execution, state, and pause/resume. I still had to design the tools, the prompt, the approval check, and the error handling myself.
+I first built this with a hand-written agent loop and my own store for pending approvals. That version is kept in the [`manual-version` branch](https://github.com/nikhil-sutar/research-mate/tree/manual-version). In the LangGraph version, the framework handles the loop, tool execution, state, and pause/resume. I still had to design the tools, the prompt, the approval check, and the error handling myself.
 
 ## Limits
 
