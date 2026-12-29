@@ -74,7 +74,4 @@ app/
 - Groq's free tier has usage limits.
 
 ## Next steps
-
-- Store pending approvals in Redis with an expiry time.
 - Rebuild the agent with LangGraph or smolagents and compare the code size.
-- Add tests for the tools and the loop.
